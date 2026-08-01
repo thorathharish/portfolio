@@ -3,7 +3,7 @@ export const SITE_CONFIG = {
   title: "Harish Shankar Thorath | AI/ML & Full-Stack Developer",
   description:
     "Portfolio of Harish Shankar Thorath — AI/ML Engineer & Full-Stack Developer specializing in Python, Golang, FastAPI, and intelligent systems.",
-  url: "https://harishthorath.dev",
+  url: "https://harishportfolio-peach.vercel.app",
   ogImage: "/images/og-image.png",
   github: "https://github.com/thorathharish",
   linkedin: "https://www.linkedin.com/in/harish-shankar-thorath-7b776722a",
