@@ -8,10 +8,10 @@ export const experiences: Experience[] = [
     companyUrl: "https://digibull.ai",
     location: "Mysore, Karnataka, India",
     startDate: "Aug 2025",
-    endDate: "Jan 2026",
-    current: false,
+    endDate: "Present",
+    current: true,
     description:
-      "Developed backend systems and contributed to production deployments for industrial AI applications.",
+      "Building backend systems and contributing to production deployments for industrial AI applications.",
     highlights: [
       "Developed backend systems using Python, Golang, and FastAPI for real-world projects and shop-floor applications",
       "Designed RESTful APIs and database schemas for QR-based cable tracking and contributed to production deployment of AOI and CAT systems",
