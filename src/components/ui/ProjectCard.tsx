@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { ExternalLink, Github, ArrowRight } from "lucide-react";
 import TiltCard from "./TiltCard";
 import TechBadge from "./TechBadge";
+import ProjectVisual from "./ProjectVisual";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import type { Project } from "@/types";
 
@@ -49,12 +50,8 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
             </div>
           </div>
 
-          {/* Image placeholder */}
-          <div className="w-full h-40 rounded-lg mb-4 bg-gradient-to-br from-neon-green/5 via-neon-cyan/5 to-neon-purple/5 border border-white/5 flex items-center justify-center">
-            <span className="text-4xl opacity-30">
-              {project.category === "AI/ML" ? "🧠" : project.category === "Full-Stack" ? "⚡" : "🎨"}
-            </span>
-          </div>
+          {/* Project cover */}
+          <ProjectVisual project={project} compact />
 
           {/* Title & Description */}
           <h3 className="text-xl font-bold font-mono text-text-primary mb-1">
@@ -66,13 +63,18 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
           </p>
 
           {/* Metrics */}
-          <div className="grid grid-cols-3 gap-2 mb-4 py-3 border-t border-b border-white/5">
+          <div className="flex flex-col sm:grid sm:grid-cols-3 gap-1.5 sm:gap-2 mb-4 py-3 border-t border-b border-white/5">
             {project.metrics.map((metric) => (
-              <div key={metric.label} className="text-center">
-                <div className="text-neon-green font-mono text-sm font-bold">
+              <div
+                key={metric.label}
+                className="flex items-baseline justify-between gap-2 sm:block sm:text-center min-w-0"
+              >
+                <div className="text-neon-green font-mono text-xs sm:text-sm font-bold break-words min-w-0">
                   {metric.value}
                 </div>
-                <div className="text-text-muted text-xs">{metric.label}</div>
+                <div className="text-text-muted text-[11px] sm:text-xs break-words">
+                  {metric.label}
+                </div>
               </div>
             ))}
           </div>
