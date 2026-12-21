@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { Download, FileText, Eye } from "lucide-react";
 import SectionHeader from "@/components/ui/SectionHeader";
 import NeonButton from "@/components/ui/NeonButton";
@@ -41,21 +42,26 @@ export default function ResumeSection() {
                 {personalInfo.title}
               </p>
 
-              {/* Resume Preview Box */}
-              <div className="glass-card rounded-lg p-8 mb-6 border-dashed border-white/10">
-                <div className="space-y-3">
-                  <div className="h-3 bg-white/5 rounded w-3/4 mx-auto" />
-                  <div className="h-3 bg-white/5 rounded w-1/2 mx-auto" />
-                  <div className="h-3 bg-white/5 rounded w-2/3 mx-auto" />
-                  <div className="h-px bg-white/5 my-4" />
-                  <div className="h-3 bg-white/5 rounded w-full" />
-                  <div className="h-3 bg-white/5 rounded w-5/6" />
-                  <div className="h-3 bg-white/5 rounded w-4/5" />
-                </div>
-                <p className="text-text-muted text-xs font-mono mt-4">
-                  PDF Preview
-                </p>
-              </div>
+              {/* Resume Preview: a real first page, because phones do not render embedded PDFs */}
+              <a
+                href={personalInfo.resumeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block rounded-lg overflow-hidden border border-white/10 mb-6 bg-white group relative"
+                aria-label="Open the resume PDF"
+              >
+                <Image
+                  src="/resume/resume-preview.png"
+                  alt="First page of Harish Shankar Thorath's resume"
+                  width={1000}
+                  height={1294}
+                  className="w-full h-auto"
+                />
+                <span className="absolute inset-x-0 bottom-0 flex items-center justify-center gap-2 py-2 text-xs font-mono text-neon-green bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity">
+                  <Eye size={14} />
+                  Open full resume
+                </span>
+              </a>
 
               {/* Download buttons */}
               <div className="flex flex-col sm:flex-row justify-center gap-4">
