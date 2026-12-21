@@ -18,13 +18,12 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Harish Shankar Thorath | AI/ML & Full-Stack Developer",
   description:
-    "Portfolio of Harish Shankar Thorath — AI/ML Engineer & Full-Stack Developer specializing in Python, Golang, FastAPI, and intelligent systems.",
+    "Portfolio of Harish Shankar Thorath — AI/ML Engineer & Full-Stack Developer specializing in Python, FastAPI, and intelligent systems.",
   keywords: [
     "Harish Shankar Thorath",
     "AI/ML Engineer",
     "Full-Stack Developer",
     "Python Developer",
-    "Golang",
     "FastAPI",
     "Portfolio",
     "Software Engineer",
@@ -35,14 +34,14 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "Harish Shankar Thorath | AI/ML & Full-Stack Developer",
     description:
-      "AI/ML Engineer & Full-Stack Developer specializing in Python, Golang, FastAPI, and intelligent systems.",
+      "AI/ML Engineer & Full-Stack Developer specializing in Python, FastAPI, and intelligent systems.",
     siteName: "Harish Shankar Thorath Portfolio",
   },
   twitter: {
     card: "summary_large_image",
     title: "Harish Shankar Thorath | AI/ML & Full-Stack Developer",
     description:
-      "AI/ML Engineer & Full-Stack Developer specializing in Python, Golang, FastAPI, and intelligent systems.",
+      "AI/ML Engineer & Full-Stack Developer specializing in Python, FastAPI, and intelligent systems.",
   },
   robots: {
     index: true,
