@@ -23,11 +23,10 @@ export function useGitHubStats() {
           followers: 5,
           following: 10,
           topLanguages: [
-            { name: "Python", percentage: 45 },
+            { name: "Python", percentage: 50 },
             { name: "JavaScript", percentage: 25 },
             { name: "TypeScript", percentage: 15 },
-            { name: "Go", percentage: 10 },
-            { name: "Other", percentage: 5 },
+            { name: "Other", percentage: 10 },
           ],
           totalStars: 5,
         });
