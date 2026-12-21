@@ -25,7 +25,8 @@ export async function fetchGitHubStats(): Promise<GitHubStats> {
     let totalStars = 0;
 
     repos.forEach((repo: Record<string, unknown>) => {
-      if (repo.language) {
+      // Go is not listed on the site by request.
+      if (repo.language && repo.language !== "Go") {
         languageCounts[repo.language as string] = (languageCounts[repo.language as string] || 0) + 1;
       }
       totalStars += (repo.stargazers_count as number) || 0;
@@ -53,11 +54,10 @@ export async function fetchGitHubStats(): Promise<GitHubStats> {
       followers: 5,
       following: 10,
       topLanguages: [
-        { name: "Python", percentage: 45 },
+        { name: "Python", percentage: 50 },
         { name: "JavaScript", percentage: 25 },
         { name: "TypeScript", percentage: 15 },
-        { name: "Go", percentage: 10 },
-        { name: "Other", percentage: 5 },
+        { name: "Other", percentage: 10 },
       ],
       totalStars: 5,
     };
