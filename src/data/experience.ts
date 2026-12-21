@@ -49,11 +49,11 @@ export const experiences: Experience[] = [
     description:
       "Building backend systems and contributing to production deployments for industrial AI applications.",
     highlights: [
-      "Developed backend systems using Python, Golang, and FastAPI for real-world projects and shop-floor applications",
+      "Developed backend systems using Python and FastAPI for real-world projects and shop-floor applications",
       "Designed RESTful APIs and database schemas for QR-based cable tracking and contributed to production deployment of AOI and CAT systems",
       "Performed manual testing for ETQ and built a validation framework to automate and improve testing efficiency",
     ],
-    technologies: ["Python", "Golang", "FastAPI", "REST APIs", "PostgreSQL", "Testing"],
+    technologies: ["Python", "FastAPI", "REST APIs", "PostgreSQL", "Testing"],
     color: "#00ff88",
   },
   {
