@@ -8,7 +8,7 @@ export const chatPatterns: ChatPattern[] = [
   },
   {
     keywords: ["skill", "tech", "stack", "language", "framework", "tool"],
-    response: "Harish is skilled in: Python, Golang, JavaScript/TypeScript for languages; FastAPI, Django, React, Next.js for frameworks; TensorFlow, PyTorch, Scikit-learn for AI/ML; and Docker, AWS, PostgreSQL, MongoDB for tools & infrastructure. His strongest areas are AI/ML and backend development.",
+    response: "Harish is skilled in: Python, C, JavaScript/TypeScript for languages; FastAPI, Django, React, Next.js for frameworks; TensorFlow, PyTorch, Scikit-learn for AI/ML; and Docker, AWS, PostgreSQL, MongoDB for tools & infrastructure. His strongest areas are AI/ML and backend development.",
     category: "skills",
   },
   {
@@ -18,7 +18,7 @@ export const chatPatterns: ChatPattern[] = [
   },
   {
     keywords: ["experience", "intern", "job", "career", "work history"],
-    response: "Harish is a Junior Developer at DigiBull AI, building backend systems with Python, Golang and FastAPI for shop-floor applications, and was a Machine Learning Intern at Contriver working on Heart Attack Risk Prediction using Retinal Eye Images. Alongside his job he takes freelance work: right now a frontend contract for a US startup building its vendor storefront system, and before that a six-month contract on a US AI app-builder platform where he owned deployment and part of the product code. Check the Experience section for full details!",
+    response: "Harish is a Junior Developer at DigiBull AI, building backend systems with Python and FastAPI for shop-floor applications, and was a Machine Learning Intern at Contriver working on Heart Attack Risk Prediction using Retinal Eye Images. Alongside his job he takes freelance work: right now a frontend contract for a US startup building its vendor storefront system, and before that a six-month contract on a US AI app-builder platform where he owned deployment and part of the product code. Check the Experience section for full details!",
     category: "experience",
   },
   {
@@ -38,7 +38,7 @@ export const chatPatterns: ChatPattern[] = [
   },
   {
     keywords: ["python", "golang", "go", "backend", "api", "fastapi"],
-    response: "Harish excels in backend development:\n\nPython: FastAPI, Django, Flask — his primary language\nGolang: Building high-performance services\nAPIs: RESTful design, WebSockets, authentication\nDatabases: PostgreSQL, MongoDB, SQLite\n\nHe loves building scalable, efficient backend systems!",
+    response: "Harish excels in backend development:\n\nPython: FastAPI, Django, Flask — his primary language\nAPIs: RESTful design, WebSockets, authentication\nDatabases: PostgreSQL, MongoDB, SQLite\n\nHe loves building scalable, efficient backend systems!",
     category: "backend",
   },
   {
