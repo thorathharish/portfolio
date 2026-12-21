@@ -18,7 +18,7 @@ export const chatPatterns: ChatPattern[] = [
   },
   {
     keywords: ["experience", "intern", "job", "career", "work history"],
-    response: "Harish has worked as a Junior Developer at DigiBull AI building backend systems with Python, Golang, and FastAPI for shop-floor applications, and as a Machine Learning Intern at Contriver working on Heart Attack Risk Prediction using Retinal Eye Images. Check the Experience section for full details!",
+    response: "Harish is a Junior Developer at DigiBull AI, building backend systems with Python, Golang and FastAPI for shop-floor applications, and was a Machine Learning Intern at Contriver working on Heart Attack Risk Prediction using Retinal Eye Images. Alongside his job he takes freelance work: right now a frontend contract for a US startup building its vendor storefront system, and before that a six-month contract on a US AI app-builder platform where he owned deployment and part of the product code. Check the Experience section for full details!",
     category: "experience",
   },
   {
