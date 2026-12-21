@@ -18,6 +18,8 @@ export default function ContactSection() {
     message: "",
   });
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [errorMessage, setErrorMessage] = useState("");
+  const [honeypot, setHoneypot] = useState("");
   const formAnim = useScrollAnimation();
   const infoAnim = useScrollAnimation();
 
@@ -25,11 +27,13 @@ export default function ContactSection() {
     e.preventDefault();
     setStatus("sending");
 
+    setErrorMessage("");
+
     try {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, company: honeypot }),
       });
 
       if (res.ok) {
@@ -37,9 +41,17 @@ export default function ContactSection() {
         setFormData({ name: "", email: "", subject: "", message: "" });
         setTimeout(() => setStatus("idle"), 3000);
       } else {
+        const data = await res.json().catch(() => ({}));
+        setErrorMessage(
+          data?.error ||
+            "The message could not be sent. Please email me directly at thorathharish3@gmail.com."
+        );
         setStatus("error");
       }
     } catch {
+      setErrorMessage(
+        "The message could not be sent. Please check your connection or email me directly at thorathharish3@gmail.com."
+      );
       setStatus("error");
     }
   };
@@ -68,6 +80,19 @@ export default function ContactSection() {
           >
             <GlassCard padding="lg">
               <form onSubmit={handleSubmit} className="space-y-4">
+                {/* Honeypot: hidden from people, filled by bots */}
+                <div className="absolute left-[-9999px] top-auto h-px w-px overflow-hidden" aria-hidden="true">
+                  <label htmlFor="contact-company">Company</label>
+                  <input
+                    id="contact-company"
+                    name="company"
+                    type="text"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    value={honeypot}
+                    onChange={(e) => setHoneypot(e.target.value)}
+                  />
+                </div>
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
                     <label className="text-xs font-mono text-text-muted mb-2 block">
@@ -132,6 +157,12 @@ export default function ContactSection() {
                     className={inputStyles + " resize-none"}
                   />
                 </div>
+
+                {status === "error" && errorMessage && (
+                  <p className="text-xs font-mono text-neon-pink leading-relaxed">
+                    {errorMessage}
+                  </p>
+                )}
 
                 <NeonButton
                   variant="primary"
