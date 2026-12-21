@@ -21,7 +21,7 @@ const strengthPillars = [
     icon: Code2,
     title: "Build",
     description:
-      "Engineering scalable systems with Python, Golang, FastAPI, and modern web tech.",
+      "Engineering scalable systems with Python, FastAPI, and modern web tech.",
     color: "text-neon-cyan",
     borderColor: "border-neon-cyan/20",
   },
