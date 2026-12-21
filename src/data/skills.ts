@@ -6,7 +6,6 @@ export const skillCategories: SkillCategory[] = [
     name: "Languages",
     icon: "Code2",
     skills: [
-      { name: "Golang", level: 80, color: "#00ADD8" },
       { name: "Python", level: 90, color: "#3776AB" },
       { name: "C", level: 70, color: "#A8B9CC" },
     ],
