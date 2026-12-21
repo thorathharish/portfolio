@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowLeft, ExternalLink, Github } from "lucide-react";
 import TechBadge from "@/components/ui/TechBadge";
+import ProjectVisual from "@/components/ui/ProjectVisual";
 import GlassCard from "@/components/ui/GlassCard";
 import NeonButton from "@/components/ui/NeonButton";
 import { projects } from "@/data/projects";
@@ -58,22 +59,18 @@ export default function ProjectPage() {
             <p className="text-neon-cyan font-mono text-sm">{project.tagline}</p>
           </div>
 
-          {/* Image placeholder */}
-          <div className="w-full h-64 rounded-xl mb-8 bg-gradient-to-br from-neon-green/5 via-neon-cyan/5 to-neon-purple/5 border border-white/5 flex items-center justify-center">
-            <span className="text-6xl opacity-20">
-              {project.category === "AI/ML" ? "🧠" : project.category === "Full-Stack" ? "⚡" : "🎨"}
-            </span>
-          </div>
+          {/* Project cover */}
+          <ProjectVisual project={project} />
 
           {/* Metrics */}
-          <div className="grid grid-cols-3 gap-4 mb-8">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mb-8">
             {project.metrics.map((metric) => (
               <GlassCard key={metric.label} padding="md">
-                <div className="text-center">
-                  <div className="text-2xl font-bold font-mono text-neon-green">
+                <div className="flex items-baseline justify-between gap-3 sm:block sm:text-center">
+                  <div className="text-xl sm:text-2xl font-bold font-mono text-neon-green break-words min-w-0">
                     {metric.value}
                   </div>
-                  <div className="text-text-muted text-xs font-mono mt-1">
+                  <div className="text-text-muted text-xs font-mono sm:mt-1">
                     {metric.label}
                   </div>
                 </div>
@@ -86,7 +83,7 @@ export default function ProjectPage() {
             {/* Overview */}
             <GlassCard padding="lg">
               <h2 className="text-lg font-bold font-mono text-text-primary mb-3">
-                <span className="text-neon-green mr-2">##</span>Overview
+                <span className="text-neon-green mr-2">&gt;</span>Overview
               </h2>
               <p className="text-text-secondary font-sans leading-relaxed">
                 {project.longDescription || project.description}
